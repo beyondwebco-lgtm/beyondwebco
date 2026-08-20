@@ -1,8 +1,16 @@
 import { MetadataRoute } from "next";
+import { caseStudiesData } from "@/components/pages/CaseStudyClient";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.beyondwebco.com";
   const currentDate = new Date().toISOString();
+
+  const caseStudyRoutes = Object.keys(caseStudiesData).map((slug) => ({
+    url: `${baseUrl}/work/${slug}`,
+    lastModified: currentDate,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
 
   return [
     {
@@ -35,5 +43,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    ...caseStudyRoutes,
   ];
 }

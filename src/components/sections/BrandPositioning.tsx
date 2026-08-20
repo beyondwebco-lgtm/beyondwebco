@@ -1,12 +1,12 @@
 import { TextLink } from "@/components/ui/Button";
 
 const capabilitiesPreview = [
-  "Web Design",
-  "Web Engineering",
-  "Digital Products",
-  "Performance",
-  "SEO",
-  "Cloud",
+  "Web Design Studio",
+  "Next.js Development",
+  "React Web Apps",
+  "SEO Optimization",
+  "Custom Software Engineering",
+  "High Performance Websites",
 ];
 
 export default function BrandPositioning() {
