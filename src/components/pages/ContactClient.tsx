@@ -260,22 +260,40 @@ export default function ContactClient() {
                 </div>
                 <div>
                   <p className="text-[12px] uppercase font-semibold text-[#7a7a7a] mb-1">Phone / WhatsApp</p>
-                  <a
-                    href="tel:+918019082307"
-                    className="text-[#0066cc] font-medium hover:underline text-[16px]"
-                  >
-                    +91 80190 82307
-                  </a>
+                  <div className="flex gap-4">
+                    <a
+                      href="tel:+918019082307"
+                      className="text-[#0066cc] font-medium hover:underline text-[16px]"
+                    >
+                      Call
+                    </a>
+                    <a
+                      href="https://wa.me/918019082307"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#0066cc] font-medium hover:underline text-[16px]"
+                    >
+                      Chat
+                    </a>
+                  </div>
                 </div>
                 <div>
-                  <p className="text-[12px] uppercase font-semibold text-[#7a7a7a] mb-1">Social Channel</p>
+                  <p className="text-[12px] uppercase font-semibold text-[#7a7a7a] mb-1">Social Channels</p>
                   <a
                     href="https://instagram.com/beyondwebco"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[#0066cc] font-medium hover:underline text-[16px]"
+                    className="text-[#0066cc] font-medium hover:underline text-[16px] block mb-2"
                   >
                     Instagram @beyondwebco
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/company/beyondwebco/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#0066cc] font-medium hover:underline text-[16px] block"
+                  >
+                    LinkedIn @beyondwebco
                   </a>
                 </div>
               </div>

@@ -97,6 +97,7 @@ const jsonLd = {
       logo: "https://www.beyondwebco.com/logo.webp",
       sameAs: [
         "https://instagram.com/beyondwebco",
+        "https://www.linkedin.com/company/beyondwebco/",
       ],
       contactPoint: {
         "@type": "ContactPoint",

@@ -95,7 +95,17 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   className="hover:text-[#0066cc] transition-colors"
                 >
-                  Instagram @beyondwebco
+                  Instagram
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/company/beyondwebco/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#0066cc] transition-colors"
+                >
+                  LinkedIn
                 </a>
               </li>
             </ul>
