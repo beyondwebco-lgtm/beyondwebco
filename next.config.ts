@@ -37,7 +37,9 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   images: {
-    formats: ["image/avif", "image/webp"],
+    // Portfolio images are already compressed AVIF/WebP assets.
+    // Serve them directly rather than spending runtime transformation quota.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
